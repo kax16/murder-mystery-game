@@ -1,0 +1,11 @@
+# Pliki środowiskowe
+__pycache__/
+*.pyc
+.env
+
+# PyCharm/VSCode
+.idea/
+.vscode/
+
+# Dane lokalne
+murder_mystery_generator/data/
