@@ -11,9 +11,9 @@ from models.relationship import Relationship
 
 DATA_DIR = "data"
 
-def load_json(filename):
-    path = os.path.join(DATA_DIR, filename)
-    print(f"🔍 Szukam pliku: {path}") 
+def load_json(filename: str):
+    path = os.path.join(os.path.dirname(__file__), "..", "data", filename)
+    print(f"🔍 Szukam pliku: {path}")
     with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
     
@@ -41,6 +41,7 @@ def load_case():
         clues=clues,
         documents=documents,
         timeline=timeline,
-        relationships=relationships
+        relationships=relationships,
+        solution="Marek zabił Anne"
     )
 

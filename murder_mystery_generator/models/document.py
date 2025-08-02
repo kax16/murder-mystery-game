@@ -1,10 +1,12 @@
 class Document:
-    def __init__(self, id, type, title, content, timestamp, author, target, linked_to, is_fake=False, clue_ids=None, summary_tags=None):
+    def __init__(self, id, type, title, content, timestamp, relevance, truth_value, author, target, linked_to, is_fake=False, clue_ids=None, summary_tags=None):
         self.id = id
         self.type = type
         self.title = title
         self.content = content
         self.timestamp = timestamp
+        self.relevance = relevance
+        self.relevance = truth_value
         self.author = author
         self.target = target
         self.linked_to = linked_to

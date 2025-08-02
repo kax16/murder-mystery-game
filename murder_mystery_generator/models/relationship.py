@@ -3,7 +3,12 @@ class Relationship:
         self.person_a = person_a
         self.person_b = person_b
         self.type = type
-        self.stength = strength
+        self.strength = strength
         self.is_hidden = is_hidden
         self.notes = notes
         
+    def __str__(self):
+        return f"{self.person_a} - {self.type} - {self.person_b} ({self.notes})"
+
+    def __repr__(self):
+        return f"Relationship({self.person_a}, {self.person_b}, {self.type})"
